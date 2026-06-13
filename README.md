@@ -1,43 +1,58 @@
-Bitcoin Price Time Series Forecasting (LSTM)
-Proyek ini merupakan submission akhir untuk proyek Deep Learning Tigkat mahir. Proyek ini berfokus pada pembangunan model Deep Learning menggunakan LSTM (Long Short-Term Memory) untuk melakukan peramalan harga penutupan (close price) Bitcoin berdasarkan data historis dan berbagai indikator teknikal.
+# 📈 Bitcoin Price Forecasting (LSTM)
 
-🚀 Deskripsi Proyek
-Prediksi harga aset kripto adalah tantangan yang kompleks karena volatilitasnya yang tinggi. Notebook ini mengimplementasikan alur kerja end-to-end untuk membangun model time series yang mampu menangkap pola temporal pada data harga Bitcoin.
+> Sebuah proyek implementasi *Deep Learning* untuk memprediksi pergerakan harga Bitcoin menggunakan arsitektur **Long Short-Term Memory (LSTM)**.
 
-🛠️ Tech Stack & Library
-Proyek ini dikembangkan menggunakan Python dengan dukungan pustaka berikut:
+## 🚀 Sekilas Tentang Proyek
 
-Deep Learning: TensorFlow, Keras
+Proyek ini dirancang untuk menjawab tantangan dalam peramalan deret waktu (*time series forecasting*) pada pasar kripto yang sangat fluktuatif. Dengan menggabungkan data historis harga dan berbagai indikator teknikal, model ini mempelajari pola untuk memberikan prediksi harga penutupan (*close price*) yang lebih akurat.
 
-Data Processing: Pandas, NumPy
+## 🛠️ Tech Stack
 
-Visualization: Matplotlib, Seaborn
+| Kategori | Teknologi |
+| --- | --- |
+| **Deep Learning** | `TensorFlow`, `Keras` |
+| **Data Processing** | `Pandas`, `NumPy` |
+| **Visualisasi** | `Matplotlib`, `Seaborn` |
+| **Analisis Statistik** | `Statsmodels`, `Scikit-Learn` |
 
-Analysis: Statsmodels (untuk analisis ACF/PACF), Scikit-Learn
+---
 
-📊 Fitur & Metodologi
-Model ini dilatih menggunakan berbagai fitur teknikal untuk meningkatkan akurasi:
+## 📊 Fitur Utama
 
-Price Data: Harga penutupan (close price).
+* **Feature Engineering**: Integrasi indikator teknikal populer seperti **RSI, MACD, ATR, dan KAMAO**.
+* **Rolling Statistics**: Menggunakan *rolling mean* dan *std* untuk menangkap tren jangka pendek.
+* **Analisis Autokorelasi**: Implementasi **ACF** dan **PACF** untuk mengoptimalkan *lag* pada model.
+* **Model Performa**: Evaluasi menggunakan metrik **MAE** dan **MSE** untuk memvalidasi akurasi prediksi.
 
-Technical Indicators: RSI, MACD Histogram, ATR, dan KAMAO.
+---
 
-Feature Engineering: Penggunaan Rolling Statistics (Mean & Std) untuk menangkap tren jangka pendek.
+## 📁 Struktur Repository
 
-Data Analysis: Melakukan pembersihan data, analisis korelasi, dan uji stasioneritas.
+```text
+├── 📂 data/                    # Dataset Bitcoin (.csv)
+├── 📂 models/                  # File bobot model (.weights)
+├── 📄 Submision_Akhir_DLTM.ipynb # Notebook utama (Preprocessing & Training)
+└── 📄 README.md                # Dokumentasi proyek
 
-Model Architecture: Arsitektur LSTM yang dioptimalkan untuk memproses sekuens data historis guna memprediksi harga di langkah waktu berikutnya.
+```
 
-📁 Struktur Berkas
-Submision_Akhir_DLTM_Ananda_Safrida.ipynb: Notebook utama berisi alur dari pra-pemrosesan hingga evaluasi model.
+---
 
-model_baseline_lstm.weights...: File bobot model yang telah dilatih.
+## ⚙️ Cara Menjalankan
 
-data/: [Opsional: Jika ada folder data, sebutkan di sini].
+1. **Clone repository ini**:
+`git clone https://github.com/username/bitcoin-price-forecasting-lstm.git`
+2. **Instal dependensi**:
+`pip install -r requirements.txt`
+3. **Jalankan Notebook**: Buka file `.ipynb` di Jupyter Notebook atau Google Colab untuk melihat alur pelatihan model.
 
-📈 Evaluasi
-Kinerja model diukur menggunakan metrik:
+---
 
-MAE (Mean Absolute Error): Mengukur rata-rata besarnya kesalahan prediksi.
+## 👤 Penulis
 
-MSE (Mean Squared Error): Menghukum kesalahan besar lebih berat daripada kesalahan kecil.
+**Ananda Safrida**
+
+* [GitHub Profile](https://www.google.com/search?q=https://github.com/nnda-fr)
+
+
+*Jika proyek ini membantu riset Anda, jangan lupa untuk memberikan ⭐ pada repository ini!*
